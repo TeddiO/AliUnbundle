@@ -1,0 +1,50 @@
+.aei-hidden-ad,
+.aei-hidden-gift,
+html.aei-hide-gifts a[href*="/welcomegiftspmpc" i],
+html.aei-hide-gifts .card-out-wrapper:has(> a[href*="/welcomegiftspmpc" i]) {
+    display: none !important;
+}
+
+a.aei-deal-link {
+    display: block !important;
+    width: fit-content;
+    max-width: 100%;
+    padding: 2px 3px;
+    margin: 2px 0 0;
+    color: #666 !important;
+    font-size: 11px !important;
+    line-height: 1.3;
+    font-weight: normal !important;
+    text-decoration: underline !important;
+    cursor: pointer;
+}
+
+/* AliExpress expands the main anchor with z-index: 12 on hover. Keep
+   the offer link inside the card and above that expanded anchor. */
+.card-out-wrapper > a.aei-deal-link {
+    position: absolute !important;
+    inset: 8px auto auto 8px !important;
+    z-index: 2;
+    display: inline-flex !important;
+    align-items: center;
+    margin: 0 !important;
+    padding: 4px 7px !important;
+    background: #fff !important;
+    color: #087e82 !important;
+    border: 1px solid #087e82;
+    border-radius: 6px;
+    box-shadow: 0 1px 3px #0002;
+    font-weight: 600 !important;
+    text-decoration: none !important;
+    white-space: nowrap;
+}
+
+.card-out-wrapper:hover > a.aei-deal-link,
+.card-out-wrapper:focus-within > a.aei-deal-link {
+    z-index: 14 !important;
+}
+
+a.aei-deal-link:hover,
+a.aei-deal-link:focus-visible {
+    text-decoration: underline !important;
+}

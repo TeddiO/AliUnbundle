@@ -1,0 +1,36 @@
+# Store listing images and original artwork (keep runtime assets in icons/)
+/*.png
+/*.jpg
+/*.jpeg
+/*.webp
+/*.gif
+
+# Release packages and build output
+*.zip
+*.crx
+*.pem
+*.key
+/dist/
+/build/
+/coverage/
+
+# Dependencies and caches
+node_modules/
+.cache/
+.npm/
+.eslintcache
+*.log
+
+# Local environment
+.env
+.env.*
+!.env.example
+
+# Editor and operating system files
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+Desktop.ini
