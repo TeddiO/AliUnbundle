@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>AliUnbundle settings</title>
+    <link rel="stylesheet" href="popup.css">
+    <script defer src="settings.js"></script>
+    <script defer src="popup.js"></script>
+</head>
+<body>
+    <header>
+        <img src="icons/icon48.png" alt="" width="40" height="40">
+        <h1>AliUnbundle</h1>
+    </header>
+    <main aria-label="Browsing preferences">
+        <label class="setting">
+            <span class="copy">
+                <strong>Direct Choice links</strong>
+                <span>Open products instead of bundle pages.</span>
+            </span>
+            <input type="checkbox" id="redirectBundles" role="switch" disabled>
+            <span class="switch" aria-hidden="true"></span>
+        </label>
+        <label class="setting">
+            <span class="copy">
+                <strong>Direct SuperDeals links</strong>
+                <span>Go straight to individual product listings.</span>
+            </span>
+            <input type="checkbox" id="redirectSuperDeals" role="switch" disabled>
+            <span class="switch" aria-hidden="true"></span>
+        </label>
+        <label class="setting">
+            <span class="copy">
+                <strong>Hide sponsored products</strong>
+                <span>Remove listings marked Ad or Sponsored.</span>
+            </span>
+            <input type="checkbox" id="hideAds" role="switch" disabled>
+            <span class="switch" aria-hidden="true"></span>
+        </label>
+        <label class="setting">
+            <span class="copy">
+                <strong>Hide free gifts</strong>
+                <span>Remove free-gift and welcome promotions.</span>
+            </span>
+            <input type="checkbox" id="hideGifts" role="switch" disabled>
+            <span class="switch" aria-hidden="true"></span>
+        </label>
+    </main>
+    <footer id="status" role="status">Changes apply without refreshing.</footer>
+</body>
+</html>

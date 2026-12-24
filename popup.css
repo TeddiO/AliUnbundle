@@ -1,0 +1,101 @@
+:root {
+    color-scheme: light dark;
+    font: 13px/1.4 system-ui, -apple-system, sans-serif;
+    --surface: #fff;
+    --ink: #102c30;
+    --muted: #54676a;
+    --line: #e0e8e8;
+    --off: #a6b6b8;
+    --teal: #087e82;
+    --hover: #f0f7f6;
+    --error: #a42626;
+}
+
+* { box-sizing: border-box; }
+body {
+    width: 328px;
+    margin: 0;
+    color: var(--ink);
+    background: var(--surface);
+}
+
+header {
+    padding: 17px 18px;
+    display: flex;
+    gap: 11px;
+    align-items: center;
+    border-bottom: 1px solid var(--line);
+}
+
+header img { border-radius: 9px; }
+h1 { margin: 0; font-size: 19px; font-weight: 750; letter-spacing: -.45px; }
+main { padding: 3px 18px; }
+
+.setting {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-height: 68px;
+    padding: 12px 0;
+    cursor: pointer;
+}
+
+.setting + .setting { border-top: 1px solid var(--line); }
+.copy { flex: 1; display: grid; gap: 3px; }
+.copy strong { font-size: 13px; font-weight: 650; }
+.copy > span { font-size: 11px; color: var(--muted); }
+
+.setting input {
+    position: absolute;
+    right: 0;
+    width: 38px;
+    height: 23px;
+    opacity: 0;
+    margin: 0;
+}
+
+.switch {
+    flex: 0 0 38px;
+    width: 38px;
+    height: 23px;
+    border-radius: 20px;
+    background: var(--off);
+    padding: 3px;
+    transition: background .15s ease;
+}
+
+.switch::after {
+    content: "";
+    display: block;
+    width: 17px;
+    height: 17px;
+    border-radius: 50%;
+    background: #fff;
+    box-shadow: 0 1px 3px #0002;
+    transition: transform .15s ease;
+}
+
+input:checked + .switch { background: var(--teal); }
+input:checked + .switch::after { transform: translateX(15px); }
+input:focus-visible + .switch { outline: 2px solid var(--teal); outline-offset: 3px; }
+input:disabled + .switch { opacity: .5; cursor: wait; }
+footer { padding: 12px 18px 14px; font-size: 11px; color: var(--muted); background: var(--hover); border-top: 1px solid var(--line); }
+footer.error { color: var(--error); }
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --surface: #142426;
+        --ink: #edf7f6;
+        --muted: #adc4c3;
+        --line: #304547;
+        --off: #51696b;
+        --teal: #0f9699;
+        --hover: #1c3032;
+        --error: #ffaaaa;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .switch, .switch::after { transition: none; }
+}
